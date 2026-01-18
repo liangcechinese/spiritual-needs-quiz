@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>精神需求测试 - 测试结果</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header" style="padding: 30px 20px;">
+            <h1 style="font-size: 1.8em;">🧘‍♂️ 精神需求测试结果</h1>
+        </header>
+
+        <div class="result-container">
+            <div class="result-header">
+                <h1>你的测试结果</h1>
+                <p class="result-description">
+                    根据你的回答，我们分析了你在10个核心精神维度上的倾向性。
+                    以下是你的精神需求占比图，可以帮助你更清晰地了解自己的内在驱动力。
+                </p>
+            </div>
+
+            <div class="chart-container">
+                <div class="chart">
+                    <canvas id="resultChart"></canvas>
+                </div>
+            </div>
+
+            <div class="dimensions-list" id="dimensionsList">
+                <!-- 维度结果将通过 JavaScript 动态加载 -->
+            </div>
+
+            <!-- AI 深度分析区域 -->
+            <div class="ai-analysis-section" id="aiAnalysisSection">
+                <div class="ai-header">
+                    <h2>🤖 AI 深度分析</h2>
+                    <p>基于专业的心理学模型，为你提供更深入的个性化分析和成长建议</p>
+                </div>
+
+                <button class="btn btn-ai" id="aiAnalyzeBtn">获取 AI 深度分析</button>
+
+                <!-- 加载状态 -->
+                <div class="ai-loading" id="aiLoading" style="display: none;">
+                    <div class="ai-spinner"></div>
+                    <p>AI 正在分析你的测试结果...</p>
+                    <p class="loading-tip">这可能需要几秒钟，请稍候</p>
+                </div>
+
+                <!-- 分析结果 -->
+                <div class="ai-result" id="aiResult" style="display: none;">
+                    <div class="ai-result-content" id="aiResultContent">
+                        <!-- AI 分析内容将通过 JavaScript 动态加载 -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="btn-container">
+                <button class="btn" id="retestBtn">再测一次</button>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>© 2026 精神需求测试 | 基于积极心理学和人本主义心理学研究</p>
+        </footer>
+    </div>
+
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/questions.js"></script>
+    <script src="js/result.js"></script>
+</body>
+</html>

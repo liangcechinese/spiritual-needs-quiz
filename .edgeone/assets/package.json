@@ -1,0 +1,12 @@
+{
+  "name": "spiritual-needs-quiz",
+  "version": "1.0.0",
+  "description": "这是一个基于HTML/CSS/JavaScript开发的在线心理测试网站，旨在评估用户在10个核心精神维度上的倾向性。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

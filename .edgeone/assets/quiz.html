@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>精神需求测试 - 进行测试</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header" style="padding: 30px 20px;">
+            <h1 style="font-size: 1.8em;">🧘‍♂️ 精神需求测试</h1>
+        </header>
+
+        <div class="quiz-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-text">
+                题目 <span id="currentNum">1</span> / <span id="totalNum">60</span>
+            </div>
+
+            <div class="question-container" id="questionContainer">
+                <!-- 题目内容将通过 JavaScript 动态加载 -->
+            </div>
+
+            <div class="navigation-buttons">
+                <button class="nav-btn nav-btn-prev" id="prevBtn" disabled>上一题</button>
+                <button class="nav-btn nav-btn-next" id="nextBtn" disabled>下一题</button>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>© 2026 精神需求测试</p>
+        </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="js/questions.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>
